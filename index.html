@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snake</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <h1>贪吃蛇</h1>
+        <div class="scoreboard">
+          <span>分数:</span>
+          <strong id="score">0</strong>
+        </div>
+      </header>
+
+      <section class="game-wrap">
+        <div
+          id="board"
+          class="board"
+          role="application"
+          aria-label="贪吃蛇游戏区域"
+          tabindex="0"
+        ></div>
+        <p id="status" class="status">方向键或 WASD 控制，空格暂停。</p>
+      </section>
+
+      <section class="actions">
+        <button id="pauseBtn" type="button">暂停</button>
+        <button id="restartBtn" type="button">重新开始</button>
+      </section>
+
+      <section class="touch-controls" aria-label="触控方向键">
+        <button data-dir="up" type="button">↑</button>
+        <div class="touch-middle">
+          <button data-dir="left" type="button">←</button>
+          <button data-dir="down" type="button">↓</button>
+          <button data-dir="right" type="button">→</button>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
